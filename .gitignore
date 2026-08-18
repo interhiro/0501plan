@@ -1,0 +1,21 @@
+# 秘密情報（Slack Webhook URL、Notion/Langfuse のキー）
+.env
+.env.*
+!.env.example
+
+# エンジンの状態（真実の源だが、個人データなのでコミットしない）
+*.db
+*.sqlite
+*.sqlite3
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# OS
+.DS_Store
